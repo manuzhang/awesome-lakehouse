@@ -48,6 +48,7 @@ a curated list of awesome [Lakehouse](https://www.databricks.com/sites/default/f
 ### Observability
 
 - [Nimtable](https://github.com/nimtable/nimtable) [TypeScript] - The observability platform for Iceberg lakehouses.
+- [IceGraph](https://github.com/YanivZalach/IceGraph) [TypeScript] - A read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data files as an interactive graph, using Spark Connect, DuckDB, or PyIceberg.
 
 ### Machine Learning
 
